@@ -1,0 +1,16 @@
+{
+  "name": "retro-client-worldwide-signalling",
+  "version": "1.1.0",
+  "private": true,
+  "description": "Public WebSocket signalling service for RETRO CLIENT Phase 1A WebRTC multiplayer",
+  "main": "retro-client-multiplayer-server.js",
+  "engines": {
+    "node": ">=20"
+  },
+  "scripts": {
+    "start": "node retro-client-multiplayer-server.js"
+  },
+  "dependencies": {
+    "ws": "^8.18.0"
+  }
+}
